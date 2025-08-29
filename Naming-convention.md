@@ -43,9 +43,9 @@
 <details>
   <summary>Constants and Variables</summary>
 
-* Use **camelCase** for variables and constants that are not exported or are local.
-* Use **PascalCase** for enums.
-* Use **UPPER_SNAKE_CASE** for exported constants.
+* Use `camelCase` for variables and constants that are not exported or are local.
+* Use `PascalCase` for enums.
+* Use `UPPER_SNAKE_CASE` for exported constants.
 * Use meaningful, descriptive names.
 * Avoid abbreviations unless widely understood.
 * Prefix boolean variables with `is`, `has`, `can`, `should` to indicate boolean nature.
