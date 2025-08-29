@@ -2,7 +2,7 @@
 
 * Always prefer descriptive and meaningful names over short or vague ones.
 * Avoid abbreviations unless they are well-known acronyms.
-* Exported constants use `UPPER_SNAKE_CASE`; local constants use `camelCase`.
+* Exported constants use `UPPER_SNAKE_CASE`; local constants use `camelCase`, enums use `PascalCase`.
 * Prefix boolean variables and functions with `is`, `has`, `can`, `should`, etc.
 * Use verbs or verb phrases that clearly describe the action in functions name.
 * Avoid generic names like `handleClick` without context.
@@ -16,6 +16,8 @@
 | const load_menu = async () => { ... }   | const loadMenu = async () => { ... }                       |
 | const permissionsCheck = () => boolean; | const hasPermissions = (permissionKey: string) => boolean; |
 | const categoriesCheck = () => { ... }   | const isCategoryAvailable = (item, categories) => boolean; |
+| enum userRoles = { ... }                | enum UserRoles = { ... }                                   |
+| export enum ROLES = { ... }             | enum Roles = { ... }                                       |
 
 ### React
 * For React components and providers, always use folder + `index.tsx` pattern for better import paths and scalability.
@@ -32,3 +34,19 @@
 | `Aside/Logo`               | `Logotype`           | `AsideLogo`          |
 | `Aside/UserActions`        | `UserActions`        | `AsideUserActions`   |
 | `TemporaryInnerPage`       | `TempPage` or `Page` | `TemporaryInnerPage` |
+
+
+
+# 🤓 Nerd-Friendly
+
+
+<details>
+  <summary>Constants and Variables</summary>
+
+* Use **camelCase** for variables and constants that are not exported or are local.
+* Use **PascalCase** for enums.
+* Use **UPPER_SNAKE_CASE** for exported constants.
+* Use meaningful, descriptive names.
+* Avoid abbreviations unless widely understood.
+* Prefix boolean variables with `is`, `has`, `can`, `should` to indicate boolean nature.
+</details>
