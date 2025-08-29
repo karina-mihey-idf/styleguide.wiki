@@ -13,6 +13,7 @@
 | const max_retries = 3;                  | const maxRetries = 3;                                      |
 | const authorized = true;                | const isAuthorized = true;                                 |
 | export const maxLoginAttempts = 5;      | export const MAX_LOGIN_ATTEMPTS = 5;                       |
+| export const CONFIG = { KEY: 'value' }; | export const CONFIG = { key: 'value' };                    |
 | const load_menu = async () => { ... }   | const loadMenu = async () => { ... }                       |
 | const permissionsCheck = () => boolean; | const hasPermissions = (permissionKey: string) => boolean; |
 | const categoriesCheck = () => { ... }   | const isCategoryAvailable = (item, categories) => boolean; |
@@ -50,4 +51,36 @@
 * Use meaningful, descriptive names.
 * Avoid abbreviations unless widely understood.
 * Prefix boolean variables with `is`, `has`, `can`, `should` to indicate boolean nature.
+
+**Wrong:**
+```ts
+let d; // elapsed time in days
+let FIRSTNAME = 'Tom';
+const lnm = 'Hanks';
+class analytics_chart{};
+const l = lstnm.length;
+const boo = false;
+const theCustomersListWithoutFilter = [];
+const songString = 'Remember the name';
+const dbl = y.map((i) => {
+return i * 2;
+});
+function config (){};
+```
+
+**Right:**
+```ts
+let elapsedTimeInDays;
+let firstName = 'Tom';
+const lastName = 'Hanks';
+class AnalyticsChart {};
+const lastNameLength = lastName.length;
+const isComplete = false;
+const allCustomers = [];
+const songFileName = 'Remember the name';
+const yearsDoubled = years.map((year) => {
+return year * 2;
+});
+function getConfig() {};
+```
 </details>
