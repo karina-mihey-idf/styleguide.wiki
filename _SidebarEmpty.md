@@ -1,1 +1,0 @@
-  [Home](https://github.com/karina-mihey-idf/styleguide/wiki)
