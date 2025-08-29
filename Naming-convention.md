@@ -5,7 +5,27 @@
 * Exported constants use `UPPER_SNAKE_CASE`; local constants use `camelCase`, enums use `PascalCase`.
 * Prefix boolean variables and functions with `is`, `has`, `can`, `should`, etc.
 * Use verbs or verb phrases that clearly describe the action in functions name.
+* Use the same vocabulary for the same type of variable.
 * Avoid generic names like `handleClick` without context.
+* Component names are PascalCase.
+* For React components and providers, always use folder + `index.tsx` pattern for better import paths and scalability.
+* Component names reflect their folder structure and purpose and use concatenated folder names as prefixes.
+
+## Summary table
+| Item                        | Naming Convention                 | File Naming Example       |
+|-----------------------------|-----------------------------------|---------------------------|
+| Exported Constants          | UPPER_SNAKE_CASE                  | `constants.ts`            |
+| Local Constants/Variables   | camelCase                         |                           |
+| Enum                        | PascalCase                        |                           |
+| Functions                   | camelCase (verbs)                 |                           |
+| Boolean Variables/Functions | Prefix with is/has/can/should     |                           |
+| React Components            | PascalCase                        | `ComponentName/index.tsx` |
+| React Hooks                 | camelCase starting with `use`     | `useCustomHook.ts`        |
+| React Providers             | PascalCase with `Provider` suffix | `ProviderName/index.tsx`  |
+| Types and Interfaces        | PascalCase                        | `UserProfile.ts`          |
+
+
+## Examples
 
 | Wrong ❌                                 | Right ✅                                                    |
 |-----------------------------------------|------------------------------------------------------------|
@@ -20,11 +40,6 @@
 | enum userRoles = { ... }                | enum UserRoles = { ... }                                   |
 | export enum ROLES = { ... }             | enum Roles = { ... }                                       |
 
-### React
-* For React components and providers, always use folder + `index.tsx` pattern for better import paths and scalability.
-* Custom hooks and functions files should be camelCase starting with lowercase letter.
-* Component names are PascalCase.
-* Component names reflect their folder structure and purpose and use concatenated folder names as prefixes.
 
 | Path -> Component Name     | Wrong ❌              | Right ✅              |
 |----------------------------|----------------------|----------------------|
@@ -40,32 +55,36 @@
 
 # 🤓 Nerd-Friendly
 
-
-<details>
-  <summary>Rules by category</summary>
-
-### Constants and Variables
-* Use `camelCase` for variables and constants that are not exported or are local.
-* Use `PascalCase` for enums.
-* Use `UPPER_SNAKE_CASE` for exported constants.
+## General rules
+* Always prefer descriptive and meaningful names over short or vague ones.
+* Avoid abbreviations unless they are well-known acronyms.
 * Use meaningful, descriptive names.
+* Use the same vocabulary for the same type of variable.
+* Prefix boolean value with `is`, `has`, `can`, `should`, etc.
+
+## Rules by type
+<details>
+  <summary>Constants and Variables</summary>
+
+* Use `camelCase` for variables and constants that are not exported or are local.
+* Use `UPPER_SNAKE_CASE` for exported constants.
+* Use `PascalCase` for enums.
 * Avoid abbreviations unless widely understood.
-* Prefix boolean variables with `is`, `has`, `can`, `should` to indicate boolean nature.
+
+* Use meaningful and pronounceable names to variables.
 
 **Wrong:**
 ```ts
 let d; // elapsed time in days
 let FIRSTNAME = 'Tom';
 const lnm = 'Hanks';
-class analytics_chart{};
 const l = lstnm.length;
 const boo = false;
 const theCustomersListWithoutFilter = [];
 const songString = 'Remember the name';
 const dbl = y.map((i) => {
-return i * 2;
+  return i * 2;
 });
-function config (){};
 ```
 
 **Right:**
@@ -73,12 +92,88 @@ function config (){};
 let elapsedTimeInDays;
 let firstName = 'Tom';
 const lastName = 'Hanks';
-class AnalyticsChart {};
 const lastNameLength = lastName.length;
 const isComplete = false;
 const allCustomers = [];
 const songFileName = 'Remember the name';
 const yearsDoubled = years.map((year) => (year * 2));
-function getConfig() {};
 ```
+
+* Use the same vocabulary for the same type of variable
+
+**Wrong:**
+```tsx
+getUserInfo();
+fetchClientData();
+loadBorrowerInfo();
+```
+
+**Right:**
+```tsx
+getUser();
+fetchUser();
+loadUser();
+```
+
+
+* Avoid Mental Mapping
+
+**Wrong:**
+```tsx
+const locations = ["Austin"
+,
+locations.forEach(l => {
+doStuff();
+doSomeOtherStuff();
+// ...
+// ...
+// ...
+// Wait, what is `l` for again?
+dispatch(l);
+});
+```
+
+**Right:**
+```tsx
+const locations = ["Austin"
+,
+locations.forEach(location => {
+doStuff();
+doSomeOtherStuff();
+// ...
+// ...
+// ...
+dispatch(location);
+});
+```
+
+
+* Don't add unneeded context
+
+**Wrong:**
+```tsx
+const Car = {
+  carMake: "Honda",
+  carModel: "Accord",
+  carColor: "Blue",
+};
+
+const paintCar = (car, color) => {
+  car.carColor = color;
+}
+```
+
+**Right:**
+```tsx
+const Car = {
+  make: "Honda",
+  model: "Accord",
+  color: "Blue"
+};
+
+const paintCar = (car, color) => {
+  car.color = color;
+}
+```
+
 </details>
