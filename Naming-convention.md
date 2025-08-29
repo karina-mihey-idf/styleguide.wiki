@@ -1,6 +1,5 @@
 # ☝ tl;dr
 
-## General rules
 * Always prefer descriptive and meaningful names over short or vague ones.
 * Avoid abbreviations unless they are well-known acronyms.
 * Exported constants use `UPPER_SNAKE_CASE`; local constants use `camelCase`.
@@ -8,8 +7,28 @@
 * Use verbs or verb phrases that clearly describe the action in functions name.
 * Avoid generic names like `handleClick` without context.
 
+| Wrong ❌                                 | Right ✅                                                    |
+|-----------------------------------------|------------------------------------------------------------|
+| const UserName = 'John Doe';            | const userName = 'John Doe';                               |
+| const max_retries = 3;                  | const maxRetries = 3;                                      |
+| const authorized = true;                | const isAuthorized = true;                                 |
+| export const maxLoginAttempts = 5;      | export const MAX_LOGIN_ATTEMPTS = 5;                       |
+| const load_menu = async () => { ... }   | const loadMenu = async () => { ... }                       |
+| const permissionsCheck = () => boolean; | const hasPermissions = (permissionKey: string) => boolean; |
+| const categoriesCheck = () => { ... }   | const isCategoryAvailable = (item, categories) => boolean; |
+
 ### React
 * For React components and providers, always use folder + `index.tsx` pattern for better import paths and scalability.
 * Custom hooks and functions files should be camelCase starting with lowercase letter.
 * Component names are PascalCase.
 * Component names reflect their folder structure and purpose and use concatenated folder names as prefixes.
+
+| Path -> Component Name     | Wrong ❌              | Right ✅              |
+|----------------------------|----------------------|----------------------|
+| `auth/ChangePassword`      | `authChangePassword` | `ChangePassword`     |
+| `auth/ChangePassword/Form` | `PasswordChange`     | `ChangePasswordForm` |
+| `auth/Login`               | `login`              | `Login`              |
+| `Aside/Menu/Link`          | `Link`               | `AsideMenuLink`      |
+| `Aside/Logo`               | `Logotype`           | `AsideLogo`          |
+| `Aside/UserActions`        | `UserActions`        | `AsideUserActions`   |
+| `TemporaryInnerPage`       | `TempPage` or `Page` | `TemporaryInnerPage` |
