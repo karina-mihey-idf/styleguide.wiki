@@ -70,83 +70,51 @@
 * Use `UPPER_SNAKE_CASE` for exported constants.
 * Use `PascalCase` for enums.
 * Avoid abbreviations unless widely understood.
-
 * Use meaningful and pronounceable names to variables.
-
-**Wrong:**
-```ts
-let d; // elapsed time in days
-let FIRSTNAME = 'Tom';
-const lnm = 'Hanks';
-const l = lstnm.length;
-const boo = false;
-const theCustomersListWithoutFilter = [];
-const songString = 'Remember the name';
-const dbl = y.map((i) => {
-  return i * 2;
-});
-```
-
-**Right:**
-```ts
-let elapsedTimeInDays;
-let firstName = 'Tom';
-const lastName = 'Hanks';
-const lastNameLength = lastName.length;
-const isComplete = false;
-const allCustomers = [];
-const songFileName = 'Remember the name';
-const yearsDoubled = years.map((year) => (year * 2));
-```
+| Wrong ❌                                   | Right ✅                                   |
+|-------------------------------------------|-------------------------------------------|
+| let d; // elapsed time in days            | let elapsedTimeInDays;                    |
+| const lnm = 'Hanks';                      | const lastName = 'Hanks';                 |
+| const l = lstnm.length;                   | const lastNameLength = lastName.length;   |
+| const boo = false;                        | const isComplete = false;                 |
+| const theCustomersListWithoutFilter = []; | const allCustomers = [];                  |
+| const songString = 'Remember the name';   | const songFileName = 'Remember the name'; |
 
 * Use the same vocabulary for the same type of variable
-
-**Wrong:**
-```tsx
-getUserInfo();
-fetchClientData();
-loadBorrowerInfo();
-```
-
-**Right:**
-```tsx
-getUser();
-fetchUser();
-loadUser();
-```
-
+| Wrong ❌             | Right ✅      |
+|---------------------|--------------|
+| getUserInfo();      | getUser();   |
+| fetchClientData();  | fetchUser(); |
+| loadBorrowerInfo(); | loadUser();  |
 
 * Avoid Mental Mapping
 
 **Wrong:**
 ```tsx
-const locations = ["Austin"
-,
+const locations = ["Austin","New York", "San Francisco"];
 locations.forEach(l => {
-doStuff();
-doSomeOtherStuff();
-// ...
-// ...
-// ...
-// Wait, what is `l` for again?
-dispatch(l);
+  doStuff();
+  doSomeOtherStuff();
+  // ...
+  // ...
+  // ...
+  // Wait, what is `l` for again?
+  dispatch(l);
 });
 ```
 
 **Right:**
 ```tsx
-const locations = ["Austin"
-,
+const locations = ["Austin","New York", "San Francisco"];
 locations.forEach(location => {
-doStuff();
-doSomeOtherStuff();
-// ...
-// ...
-// ...
-dispatch(location);
+  doStuff();
+  doSomeOtherStuff();
+  // ...
+  // ...
+  // ...
+  dispatch(location);
 });
 ```
-
 
 * Don't add unneeded context
 **Wrong:**
