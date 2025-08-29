@@ -1,17 +1,22 @@
-## ☝ tl;dr
+# ☝ tl;dr
 
-### General rules
-* Use absolute imports.
+## General rules
+* Use _absolute_ imports.
 * Use TypeScript with strict typing.
 * Follow ESLint and Stylelint rules as configured.
-* Use SVG React components for icons.
-* Forms use Formik + Yup with typed props. 
 * Use Module-Oriented Architecture
   * Each feature or module should be self-contained.
   * Components, hooks, types, styles related to a feature can be colocated or grouped.
   * Related styles, tests, and subcomponents live inside the component folder.
+* Use SVG React components for icons.
+* Forms use Formik + Yup with typed props. 
 
-**Example:**
+**Right:**
+
+```ts
+import Login from 'components/Login';
+import { useAuth } from 'hooks/useAuth';
+```
 
 ```
 components/
@@ -29,18 +34,23 @@ hooks/
     types.ts
 ```
 
-**Right:**
-
-```ts
-import Login from 'components/Login';
-import LoginForm from 'components/Login/Form';
-import { useAuth } from 'hooks/useAuth';
-```
-
 **Wrong:**
 
 ```ts
 import LoginForm from '../../../../../components/Login/index.tsx';
+```
+
+```
+components/
+  LoginForm/
+    form.tsx
+  Login/
+    index.tsx
+  login.scss
+types/
+  login.ts
+styles/
+  login.scss
 ```
 ---
 
@@ -97,7 +107,7 @@ src/
 │       └── z-indexes.scss
 ├── App.tsx               # Root React component
 ├── main.tsx              # ReactDOM entry point
-├── vite-env.d.ts         # Vite environment typings
+└── vite-env.d.ts         # Vite environment typings
 ```
 </details>
 
@@ -160,9 +170,3 @@ src/
 - Variables organized in `variables/` folder. 
 - Use stylelint with SCSS config.
 </details>
-
-
-
-
-
----
