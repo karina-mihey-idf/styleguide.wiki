@@ -71,6 +71,7 @@
 * Use `PascalCase` for enums.
 * Avoid abbreviations unless widely understood.
 * Use meaningful and pronounceable names to variables.
+
 | Wrong ❌                                   | Right ✅                                   |
 |-------------------------------------------|-------------------------------------------|
 | let d; // elapsed time in days            | let elapsedTimeInDays;                    |
@@ -81,6 +82,7 @@
 | const songString = 'Remember the name';   | const songFileName = 'Remember the name'; |
 
 * Use the same vocabulary for the same type of variable
+
 | Wrong ❌             | Right ✅      |
 |---------------------|--------------|
 | getUserInfo();      | getUser();   |
@@ -117,6 +119,7 @@ locations.forEach(location => {
 ```
 
 * Don't add unneeded context
+
 **Wrong:**
 ```tsx
 const Car = {
