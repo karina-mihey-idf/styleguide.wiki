@@ -149,7 +149,6 @@ dispatch(location);
 
 
 * Don't add unneeded context
-
 **Wrong:**
 ```tsx
 const Car = {
