@@ -1,6 +1,5 @@
 # ☝ tl;dr
 
-## General rules
 * Use _absolute_ imports.
 * Use TypeScript with strict typing.
 * Follow ESLint and Stylelint rules as configured.
@@ -54,7 +53,7 @@ styles/
 ```
 ---
 
-### 🤓 Nerd-Friendly
+# 🤓 Nerd-Friendly
 
 <details>
   <summary>Structure example</summary>
