@@ -41,8 +41,9 @@
 
 
 <details>
-  <summary>Constants and Variables</summary>
+  <summary>Rules by category</summary>
 
+### Constants and Variables
 * Use `camelCase` for variables and constants that are not exported or are local.
 * Use `PascalCase` for enums.
 * Use `UPPER_SNAKE_CASE` for exported constants.
