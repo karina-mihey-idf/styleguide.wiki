@@ -78,9 +78,7 @@ const lastNameLength = lastName.length;
 const isComplete = false;
 const allCustomers = [];
 const songFileName = 'Remember the name';
-const yearsDoubled = years.map((year) => {
-return year * 2;
-});
+const yearsDoubled = years.map((year) => (year * 2));
 function getConfig() {};
 ```
 </details>
