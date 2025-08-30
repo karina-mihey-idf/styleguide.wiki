@@ -166,6 +166,6 @@ const paintCar = (car, color) => {
 | nearest();               | getNearestNumber(); |
 | handlerApplyInsurance(); | applyInsurance();   |
 | birthday();              | isBirthDay();       |  
-| permissionsCheck()       | hasPermissions()    |
+| permissionsCheck();      | hasPermissions();   |
 
 </details>
