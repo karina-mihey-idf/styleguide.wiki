@@ -75,7 +75,6 @@ doOtherThing();
 * Wrap all calculated expressions or complex conditions in parentheses for clarity.
 * Wrap ternary expressions in parentheses in JSX and variable assignments.
 
-
 **Wrong:**
 ```tsx
 if (value > 5 && isActive || count < 10) {
@@ -100,6 +99,14 @@ const message = (isLoggedIn ? 'Welcome' : 'Please log in');
 {(isLoading ? <Loader /> : <Component />)}
 
 const value = (a || b);
+```
+
+### Because Someone Will Ask "Why"
+<img width="490" height="367" alt="image" src="https://github.com/user-attachments/assets/941b5eda-fa21-49ab-ba4a-0e7bf6d2d7eb" />
+
+```tsx
+// what do you think author meant here?
+const id = parseInt(localityId) === $scope.settlementId || $scope.regionId;
 ```
 
 </details>
