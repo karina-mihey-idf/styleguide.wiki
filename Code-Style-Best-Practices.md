@@ -4,6 +4,8 @@
 * Always **wrap conditions in round brackets `()`**, including ternary expressions and calculated values.
 * Use early returns to reduce nesting.
 * Always use braces `{}` for **all** `if`, `else if`, and `else` blocks, even if the block contains only one statement.
+* Always run configured linters `ESLint` and `styleLint`.
+* Keep code simple, readable, and maintainable.
 
 # 🤓 Nerd-Friendly
 <details>
