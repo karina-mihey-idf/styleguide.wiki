@@ -169,3 +169,47 @@ const paintCar = (car, color) => {
 | permissionsCheck();      | hasPermissions();   |
 
 </details>
+
+
+<details>
+  <summary>React Components</summary>
+
+* Component names are in **PascalCase**.
+* File/folder names match component names exactly.
+* Main React component file: `index.tsx`
+* SCSS module file: `index.module.scss`
+* Types file: `types.ts`
+* Component props types are named as `<ComponentName>Props`.
+* Functional components typed with `FC` from React.
+
+
+**Wrong:**
+```tsx
+const asideLogo = () => { ... }; // Component named in camelCase or lowercase:
+export default asideLogo;
+
+export type Props = { ... }; // no component name prefix
+```
+
+**Right:**
+```tsx
+// src/components/Aside/Logo/index.tsx
+import type { FC } from 'react';
+import type { AsideLogoProps } from 'components/Aside/Logo/types';
+
+const AsideLogo: FC<AsideLogoProps> = ({ logo, logoPath, logoLink = '/' }) => {
+  // component code
+};
+
+export default AsideLogo;
+
+// src/components/Aside/Logo/types.ts
+import type { FC, SVGProps } from 'react';
+
+export type AsideLogoProps = {
+  logo?: FC<SVGProps<SVGSVGElement>>;
+  logoPath?: string;
+  logoLink?: string;
+};
+```
+</details>
