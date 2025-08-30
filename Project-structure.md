@@ -10,6 +10,25 @@
 * Use SVG React components for icons.
 * Forms use `Formik` + `Yup` with typed props. 
 
+**Wrong:**
+
+```ts
+import LoginForm from '../../../../../components/Login/index.tsx';
+```
+
+```
+components/
+  LoginForm/
+    form.tsx
+  Login/
+    index.tsx
+  login.scss
+types/
+  login.ts
+styles/
+  login.scss
+```
+
 **Right:**
 
 ```ts
@@ -33,26 +52,7 @@ hooks/
     types.ts
 ```
 
-**Wrong:**
-
-```ts
-import LoginForm from '../../../../../components/Login/index.tsx';
-```
-
-```
-components/
-  LoginForm/
-    form.tsx
-  Login/
-    index.tsx
-  login.scss
-types/
-  login.ts
-styles/
-  login.scss
-```
 ---
-
 # 🤓 Nerd-Friendly
 
 <details>
