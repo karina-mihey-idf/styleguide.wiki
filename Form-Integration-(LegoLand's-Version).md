@@ -6,9 +6,7 @@
 * Validation uses `Yup` schemas from `legoland`.
 * Form submission handlers receive `Formik` helpers for error handling.
 
----
-
-# Related articles
+## Related articles
 1. [API integration](TBD)
 
 ---
