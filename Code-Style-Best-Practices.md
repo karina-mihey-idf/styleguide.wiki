@@ -10,14 +10,14 @@
 # 🤓 Nerd-Friendly
 <details>
   <summary>Imports</summary>
-* Use absolute imports
-* Sort imports alphabetically within groups
 
-**Group imports** by:
-* External libraries starting with `react`.
-* Import types as `import type { ... }`
-* Other sections in alphabetical order (e.g., `api`, `components`, `constants`, `context`, `hooks`, `styles`, `types`, etc.).
+* Use absolute imports
+* **Group imports** by:
+  * External libraries starting with `react`.
+  * Other sections in alphabetical order (e.g., `api`, `components`, `constants`, `context`, `hooks`, `styles`, `types`, etc.).
 * Add comment with section name at the beginning of each section.
+* Import types as `import type { ... }`
+* Sort imports alphabetically within groups
 
 **Wrong:**
 ```tsx
