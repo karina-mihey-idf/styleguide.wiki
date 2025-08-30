@@ -7,7 +7,7 @@
 * Form submission handlers receive `Formik` helpers for error handling.
 
 ## Related articles
-1. [API integration](TBD)
+1. [API integration](https://github.com/karina-mihey-idf/styleguide/wiki/API-Integration)
 
 ---
 
