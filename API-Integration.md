@@ -1,0 +1,26 @@
+## General rules
+* Create a centralized `axios` instance with base config.
+* Use `async/await` for API calls.
+* Handle errors with `try/catch` and user feedback (e.g., toasts).
+* Keep API calls outside components or in hooks.
+* Never trust data you don't create.
+
+
+**Wrong:**
+```tsx
+const person = await fetch(apiRoute);
+person.name.first // TypeError: Cannot read property 'first' of undefined
+person.name.last // TypeError: Cannot read property 'last' of undefined
+```
+
+**Right:**
+```tsx
+try {
+  const person = await axois.get(apiRoute);
+
+  person && person.name && person.name.first
+  person?.name?.first
+} catch (e) {
+  addErrorToast();
+}
+```
