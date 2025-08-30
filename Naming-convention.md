@@ -26,6 +26,7 @@
 
 
 ## Examples
+### Constants, functions, enums
 
 | Wrong ❌                                 | Right ✅                                                    |
 |-----------------------------------------|------------------------------------------------------------|
@@ -40,6 +41,7 @@
 | enum userRoles = { ... }                | enum UserRoles = { ... }                                   |
 | export enum ROLES = { ... }             | enum Roles = { ... }                                       |
 
+### React Components
 
 | Path -> Component Name     | Wrong ❌              | Right ✅              |
 |----------------------------|----------------------|----------------------|
