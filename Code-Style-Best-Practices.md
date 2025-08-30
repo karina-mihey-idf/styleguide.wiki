@@ -7,6 +7,8 @@
 * Always **wrap conditions in round brackets `()`**, including ternary expressions and calculated values.
 * Use early returns to reduce nesting.
 * Always use braces `{}` for **all** `if`, `else if`, and `else` blocks, even if the block contains only one statement.
+* Don't use magic numbers.
+* Use constants or enums for reusing values.
 * Always run configured linters `ESLint` and `styleLint`.
 * Keep code simple, readable, and maintainable.
 
@@ -150,9 +152,45 @@ const value = (a || b);
 ### Because Someone Will Ask "Why"
 <img width="490" height="367" alt="image" src="https://github.com/user-attachments/assets/941b5eda-fa21-49ab-ba4a-0e7bf6d2d7eb" />
 
+
 ```tsx
-// what do you think author meant here?
+// what do you think author meant here? yes, it's from real project ;)
 const id = parseInt(localityId) === $scope.settlementId || $scope.regionId;
 ```
 
+</details>
+
+---
+
+<details>
+  <summary>Magic numbers & string values</summary>
+
+* Use constants (enums) to define magic numbers.
+* Use constants (enums) for reusing values. It also helps to avoid typos in such cases.
+
+**Wrong:**
+```tsx
+setTimeout(blastOff, 86400000);
+
+if (status1 === 'recurring') {}
+if (status2 === 'reccuring') {}
+if (status3 === 'reccurring') {}
+```
+
+**Right:**
+```tsx
+const millisecondsInSecond = 1000;
+const secondsInMinute = 60;
+const minutesInHour = 60;
+const hoursInDay = 24;
+
+const millisecondPerDay = (secondsInMinute * minutesInHour * hoursInDay * millisecondsInSecond); // 86400000
+
+const recurringStatus = 'recurring';
+
+if (status1 === recurringStatus) {}
+if (status2 === recurringStatus) {}
+if (status3 === recurringStatus) {}
+
+```
 </details>
