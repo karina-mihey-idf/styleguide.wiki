@@ -22,7 +22,7 @@
 | React Components            | PascalCase                        | `ComponentName/index.tsx` |
 | React Hooks                 | camelCase starting with `use`     | `useCustomHook.ts`        |
 | React Providers             | PascalCase with `Provider` suffix | `ProviderName/index.tsx`  |
-| Types and Interfaces        | PascalCase                        | `UserProfile.ts`          |
+| Types and Interfaces        | PascalCase                        | `types.ts`          |
 
 
 ## Examples
