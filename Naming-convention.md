@@ -149,3 +149,23 @@ const paintCar = (car, color) => {
 ```
 
 </details>
+
+
+<details>
+  <summary>Functions</summary>
+
+* Use **camelCase** for function names.
+* Use verbs or verb phrases that clearly describe the action.
+* Boolean-returning functions should be prefixed with `is`, `has`, `can`, `should`, etc.
+* Avoid generic names like `handleClick` without context.
+
+
+| Wrong ❌                  | Right ✅             |
+|--------------------------|---------------------|
+| toggler();               | toggle();           |
+| nearest();               | getNearestNumber(); |
+| handlerApplyInsurance(); | applyInsurance();   |
+| birthday();              | isBirthDay();       |  
+| permissionsCheck()       | hasPermissions()    |
+
+</details>
