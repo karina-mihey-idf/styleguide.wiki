@@ -1,7 +1,7 @@
 # ☝ tl;dr
 
 * Use _absolute_ imports.
-* Use TypeScript with strict typing.
+* Use `TypeScript` with strict typing.
 * Follow ESLint and Stylelint rules as configured.
 * Use `Module-Oriented` Architecture
   * Each feature or module should be self-contained.
