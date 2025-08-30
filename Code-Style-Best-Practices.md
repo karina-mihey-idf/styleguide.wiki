@@ -160,13 +160,11 @@ const id = parseInt(localityId) === $scope.settlementId || $scope.regionId;
 
 </details>
 
----
-
 <details>
-  <summary>Magic numbers & string values</summary>
+  <summary>Magic numbers & reusing values</summary>
 
-* Use constants (enums) to define magic numbers.
-* Use constants (enums) for reusing values. It also helps to avoid typos in such cases.
+## Use constants (enums) to define magic numbers and reusing values
+It also helps to avoid typos in such cases.
 
 **Wrong:**
 ```tsx
