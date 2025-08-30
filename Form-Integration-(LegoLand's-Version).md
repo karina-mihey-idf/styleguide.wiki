@@ -185,3 +185,7 @@ export default YourFeature;
 ```
 
 ---
+
+
+## Related articles
+1. [API integration](TBD)
