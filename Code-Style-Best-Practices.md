@@ -1,19 +1,41 @@
 # ☝ tl;dr
 
+* Keep import statements grouped and ordered: external libraries first, then internal modules.
+* Always **wrap conditions in round brackets `()`**, including ternary expressions and calculated values.
+* Use early returns to reduce nesting.
+* Always use braces `{}` for **all** `if`, `else if`, and `else` blocks, even if the block contains only one statement.
 
 # 🤓 Nerd-Friendly
+<details>
+  <summary>Imports</summary>
 
+* Group imports by:
+*   React and core libraries
+*   External libraries
+*   Internal modules (components, hooks, utils)
+* Use absolute imports where configured (e.g., `components/MyComponent`).
+* Sort imports alphabetically within groups.
+</details>
 
 <details>
   <summary>Conditions</summary>
 
-## Conditions and Control Flow
-* Always use **curly braces `{}`** for all `if`, `else if`, and `else` blocks, even if the block contains a single statement.
+## Prefer `if/return` pattern instead of `if/else`
 * Prefer **early return** pattern to reduce nesting and improve readability.
+* Avoid unnecessary `else` blocks after a return statement.
+* Always use **curly braces `{}`** for all `if`, `else if`, and `else` blocks, even if the block contains a single statement.
 
 **Wrong:**
 
 ```tsx
+function getStatusMessage(status: string) {
+  if (status === 'error') {
+    return 'Error occurred';
+  } else {
+    return 'All good';
+  }
+}
+
 if (!user) return null;
 
 if (value > 5)
@@ -25,6 +47,14 @@ else
 **Right:**
 
 ```tsx
+function getStatusMessage(status: string) {
+  if (status === 'error') {
+    return 'Error occurred';
+  }
+
+  return 'All good';
+}
+
 if (!user) {
   return null;
 }
@@ -36,8 +66,8 @@ if (value > 5) {
 
 doOtherThing();
 ```
----
 
+---
 
 ## Use Parentheses `()` for Calculated Values and Expressions
 * Wrap all calculated expressions or complex conditions in parentheses for clarity.
