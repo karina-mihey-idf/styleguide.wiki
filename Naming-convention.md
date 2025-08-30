@@ -10,6 +10,7 @@
 * Component names are PascalCase.
 * For React components and providers, always use folder + `index.tsx` pattern for better import paths and scalability.
 * Component names reflect their folder structure and purpose and use concatenated folder names as prefixes.
+* Use **camelCase** starting with `use` prefix for custom React hooks.
 
 ## Summary table
 | Item                        | Naming Convention                 | File Naming Example       |
@@ -22,7 +23,7 @@
 | React Components            | PascalCase                        | `ComponentName/index.tsx` |
 | React Hooks                 | camelCase starting with `use`     | `useCustomHook.ts`        |
 | React Providers             | PascalCase with `Provider` suffix | `ProviderName/index.tsx`  |
-| Types and Interfaces        | PascalCase                        | `types.ts`          |
+| Types and Interfaces        | PascalCase                        | `types.ts`                |
 
 
 ## Examples
@@ -218,3 +219,25 @@ Hunting down `Logo.tsx` inside a folder called `AsideLogoComponentFinal2` is a c
 
 **One component = one folder = predictable imports.**
 </details>
+
+
+<details>
+  <summary>React Custom Hooks</summary>
+</details>
+
+* Use **camelCase** starting with `use` prefix.
+* Use descriptive names indicating the purpose.
+
+**Wrong:**
+```tsx
+const fetchUserDataHook = () => { ... }; // no `use` prefix
+const UseAuth = () => { ... }; // PascalCase
+const useauth = () => { ... }; // lowercase after `use`
+```
+
+**Right:**
+```tsx
+const useAuth = () => { ... };
+const useUserNavigation = () => { ... };
+const useFetchUserData = () => { ... };
+```
