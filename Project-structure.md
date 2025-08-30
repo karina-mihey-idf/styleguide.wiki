@@ -2,8 +2,8 @@
 
 * Use _absolute_ imports.
 * Use `TypeScript` with strict typing.
-* Follow ESLint and Stylelint rules as configured.
-* Use `Module-Oriented` Architecture
+* Follow `ESLint` and `Stylelint` rules as configured.
+* Use `Module-Oriented` Architecture:
   * Each feature or module should be self-contained.
   * Components, hooks, types, styles related to a feature can be colocated or grouped.
   * Related styles, tests, and subcomponents live inside the component folder.
