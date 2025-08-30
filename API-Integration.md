@@ -15,8 +15,15 @@ person.name.last // TypeError: Cannot read property 'last' of undefined
 
 **Right:**
 ```tsx
+// api.ts
+export const callApi = () => axois.get(apiRoute);
+
+// Component/index.tsx
+// api
+import { callApi } from 'api';
+
 try {
-  const person = await axois.get(apiRoute);
+  const person = await callApi();
 
   person && person.name && person.name.first
   person?.name?.first
