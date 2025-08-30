@@ -10,13 +10,42 @@
 # 🤓 Nerd-Friendly
 <details>
   <summary>Imports</summary>
+* Use absolute imports
+* Sort imports alphabetically within groups
 
-* Group imports by:
-*   React and core libraries
-*   External libraries
-*   Internal modules (components, hooks, utils)
-* Use absolute imports where configured (e.g., `components/MyComponent`).
-* Sort imports alphabetically within groups.
+**Group imports** by:
+* External libraries starting with `react`.
+* Import types as `import type { ... }`
+* Other sections in alphabetical order (e.g., `api`, `components`, `constants`, `context`, `hooks`, `styles`, `types`, etc.).
+* Add comment with section name at the beginning of each section.
+
+**Wrong:**
+```tsx
+import useAuth from 'context/Auth/hook';
+import IconGear from 'assets/icon-gear.svg?react'
+import { Modal, ModalBody, ModalHeader, UncontrolledPopover } from 'reactstrap';
+import styles from 'components/Aside/UserActions/index.module.scss';;
+import IconLogout from 'assets/icon-logout.svg?react';
+import { FC, useMemo, useState } from 'react';
+import { AsideUserActionsPops } from 'components/Aside/UserActions/types';
+```
+
+**Right:**
+```tsx
+// libraries
+import { useMemo, useState } from 'react';
+// context
+import useAuth from 'context/Auth/hook';
+// static
+import IconGear from 'assets/icon-gear.svg?react';
+import IconLogout from 'assets/icon-logout.svg?react';
+// styles
+import styles from 'components/Aside/UserActions/index.module.scss';
+// types
+import type { AsideUserActionsPops } from 'components/Aside/UserActions/types';
+import type { FC } from 'react';
+```
+
 </details>
 
 <details>
