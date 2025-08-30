@@ -7,7 +7,6 @@
   * Each feature or module should be self-contained.
   * Components, hooks, types, styles related to a feature can be colocated or grouped.
   * Related styles, tests, and subcomponents live inside the component folder.
-* Use SVG React components for icons.
 * Forms use `Formik` + `Yup` with typed props. 
 
 **Wrong:**
