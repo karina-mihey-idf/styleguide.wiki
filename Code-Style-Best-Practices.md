@@ -1,6 +1,7 @@
 # ☝ tl;dr
 
 * Keep import statements grouped and ordered: external libraries first, then internal modules.
+* Use SVG React components for icons.
 * Use named exports for types and constants.
 * Use default export for React components.
 * Always **wrap conditions in round brackets `()`**, including ternary expressions and calculated values.
@@ -46,6 +47,20 @@ import styles from 'components/Aside/UserActions/index.module.scss';
 // types
 import type { AsideUserActionsPops } from 'components/Aside/UserActions/types';
 import type { FC } from 'react';
+```
+
+## Import SVG as React components
+
+**Wrong:**
+
+```tsx
+import IconLogout from 'assets/icon-logout.svg'; // no ?react suffix, no React component
+```
+
+**Right:**
+
+```tsx
+import IconLogout from 'assets/icon-logout.svg?react';
 ```
 
 </details>
