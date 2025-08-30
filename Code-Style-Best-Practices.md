@@ -1,6 +1,8 @@
 # ☝ tl;dr
 
 * Keep import statements grouped and ordered: external libraries first, then internal modules.
+* Use named exports for types and constants.
+* Use default export for React components.
 * Always **wrap conditions in round brackets `()`**, including ternary expressions and calculated values.
 * Use early returns to reduce nesting.
 * Always use braces `{}` for **all** `if`, `else if`, and `else` blocks, even if the block contains only one statement.
