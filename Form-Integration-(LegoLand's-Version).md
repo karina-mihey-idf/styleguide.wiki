@@ -1,6 +1,6 @@
 **legoland-frontend** internally uses **Formik** and **Yup** for form state management and validation.
 
-## Helpful Notes
+# Helpful Notes
 
 * `FormControl` automatically connects to Formik context provided by `Form`.
 * Validation uses `Yup` schemas from `legoland`.
