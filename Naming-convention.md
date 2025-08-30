@@ -223,7 +223,6 @@ Hunting down `Logo.tsx` inside a folder called `AsideLogoComponentFinal2` is a c
 
 <details>
   <summary>React Custom Hooks</summary>
-</details>
 
 * Use **camelCase** starting with `use` prefix.
 * Use descriptive names indicating the purpose.
@@ -241,3 +240,4 @@ const useAuth = () => { ... };
 const useUserNavigation = () => { ... };
 const useFetchUserData = () => { ... };
 ```
+</details>
