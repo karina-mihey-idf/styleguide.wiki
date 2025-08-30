@@ -8,6 +8,12 @@
 
 **Wrong:**
 ```tsx
+api.get('/data').then(response => {
+  return response.data;
+}).catch(error => {
+  console.log(error);
+});
+
 const person = await fetch(apiRoute);
 person.name.first // TypeError: Cannot read property 'first' of undefined
 person.name.last // TypeError: Cannot read property 'last' of undefined
