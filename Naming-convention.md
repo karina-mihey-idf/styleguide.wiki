@@ -212,4 +212,9 @@ export type AsideLogoProps = {
   logoLink?: string;
 };
 ```
+
+### Because Someone Will Ask "Why":
+Hunting down `Logo.tsx` inside a folder called `AsideLogoComponentFinal2` is a circle of hell Dante forgot to mention.
+
+**One component = one folder = predictable imports.**
 </details>
