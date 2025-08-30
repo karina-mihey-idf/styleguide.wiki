@@ -1,10 +1,10 @@
 # ☝ tl;dr
 
-* Always prefer descriptive and meaningful names over short or vague ones.
-* Avoid abbreviations unless they are well-known acronyms.
 * Exported constants use `UPPER_SNAKE_CASE`; local constants use `camelCase`, enums use `PascalCase`.
 * Prefix boolean variables and functions with `is`, `has`, `can`, `should`, etc.
 * Use verbs or verb phrases that clearly describe the action in functions name.
+* Always prefer descriptive and meaningful names over short or vague ones.
+* Avoid abbreviations unless they are well-known acronyms.
 * Use the same vocabulary for the same type of variable.
 * Avoid generic names like `handleClick` without context.
 * Component names are PascalCase.
