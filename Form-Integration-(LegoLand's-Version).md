@@ -7,6 +7,13 @@
 * Form submission handlers receive `Formik` helpers for error handling.
 
 ---
+
+# Related articles
+1. [API integration](TBD)
+
+---
+
+
 # Adding a New Form with Legoland
 
 ## Summary
@@ -185,7 +192,3 @@ export default YourFeature;
 ```
 
 ---
-
-
-# Related articles
-1. [API integration](TBD)
