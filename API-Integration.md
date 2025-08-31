@@ -1,5 +1,4 @@
-## General rules
-* Create a centralized `axios` instance with base config.
+* Use a centralized `axios` instance with base config for all requests.
 * Use `async/await` for API calls.
 * Handle errors with `try/catch` and user feedback (e.g., toasts).
 * Keep API calls outside components or in hooks.
